@@ -2,7 +2,7 @@
  
   **Cloud / DevOps Engineer | AWS | Terraform | Kubernetes | CI/CD**
  
-  I build and automate cloud infrastructure with a focus on AWS, Infrastructure as Code, container orchestration, CI/CD and reliable operations.
+  AWS Certified Solutions Architect – Associate | Cloud & DevOps Engineer building with AWS, Terraform, Kubernetes, Docker, Linux and CI/CD. Focused on cloud infrastructure automation, platform engineering and reliable systems.
  
   My projects cover AWS networking, highly available infrastructure, Kubernetes, containerized applications, serverless architectures, monitoring and automated deployments.
  
@@ -14,6 +14,4 @@ AWS · Terraform · Kubernetes · Docker · GitHub Actions · Linux · Python ·
  
   VPC · EC2 · EKS · RDS · S3 · IAM · ALB · Lambda · EventBridge · SNS
  
-  **Currently focused on**
- 
-  Cloud infrastructure · Platform engineering · Kubernetes · Infrastructure automation · Observability
+
